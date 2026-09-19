@@ -10,13 +10,10 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
-.env
-.env.*
 !.env.example
 *.local
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -27,3 +24,17 @@ dist-ssr
 *.sw?
 issue.md
 pr.md
+
+# Test artifacts
+__snapshots__
+*.snap
+coverage
+.nyc_output
+
+# OS artifacts
+Thumbs.db
+
+# Lock files from other package managers
+package-lock.json
+yarn.lock
+config.bat
